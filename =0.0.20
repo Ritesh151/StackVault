@@ -1,0 +1,11 @@
+Collecting cryptography
+  Using cached cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+Collecting python-multipart
+  Using cached python_multipart-0.0.37-py3-none-any.whl.metadata (6.5 kB)
+Requirement already satisfied: cffi>=2.0.0 in ./backend/.venv/lib/python3.14/site-packages (from cryptography) (2.1.1)
+Requirement already satisfied: pycparser in ./backend/.venv/lib/python3.14/site-packages (from cffi>=2.0.0->cryptography) (3.12)
+Using cached cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+Using cached python_multipart-0.0.37-py3-none-any.whl (33 kB)
+Installing collected packages: python-multipart, cryptography
+
+Successfully installed cryptography-51.0.1 python-multipart-0.0.37
